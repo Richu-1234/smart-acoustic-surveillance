@@ -6,7 +6,7 @@ The system converts speech into text and checks whether it is harmful or normal.
 
 Features
 
-- Takes audio as input.
+- Takes audio as input
 - Converts speech into text using Whisper.
 - Detects harmful speech using Machine Learning.
 - Supports English and Malayalam.
